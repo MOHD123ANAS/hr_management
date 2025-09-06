@@ -4,7 +4,35 @@ app_publisher = "Mohammed Anas"
 app_description = "HR Management"
 app_email = "mohammedanas18025@gmail.com"
 app_license = "mit"
+doc_events = {
+    "Job Offer": {
+        "on_submit": "hr_management.hr_management.automation.employee_create.create_employee_on_accept"
+    },
+    "Exit Interview": {
+        "on_submit": "hr_management.hr_management.automation.exit_interview.handle_exit_interview"
+    },
+    "Salary Slip":{
+        "before_save":"hr_management.hr_management.automation.tax_hook.apply_employee_declarations"
+    }
+}
 
+scheduler_events = {
+    "daily": [
+        "hr_management.hr_management.automation.probation.update_employment_type_daily"
+    ]
+}
+
+
+after_migrate = [
+    
+    "hr_management.hr_management.customisations.custom_fields.create_custom_fields",
+    "hr_management.hr_management.customisations.salary_assignment_update.update_income_tax_slab_field"
+]
+
+
+
+after_install = "hr_management.hr_management.customisations.custom_fields.create_custom_fields"
+before_uninstall = "hr_management.hr_management.customisations.custom_fields.create_custom_fields"
 # Apps
 # ------------------
 

@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-09-06 11:16:32.769290",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_bsds",
+  "amended_from",
+  "employee",
+  "financial_year",
+  "naming_series",
+  "column_break_lvhg",
+  "section_80c",
+  "section_80d",
+  "other_exemptions",
+  "total_declared",
+  "section_break_vtur",
+  "monthly_break_down"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_bsds",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Employee Investment Declaration",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "financial_year",
+   "fieldtype": "Link",
+   "label": "Financial Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "section_80c",
+   "fieldtype": "Currency",
+   "label": "Section 80C (LIC, PPF, ELSS, etc.)"
+  },
+  {
+   "fieldname": "section_80d",
+   "fieldtype": "Currency",
+   "label": "Section 80D (Medical Insurance)"
+  },
+  {
+   "fieldname": "other_exemptions",
+   "fieldtype": "Currency",
+   "label": "Other Exemptions"
+  },
+  {
+   "fieldname": "total_declared",
+   "fieldtype": "Currency",
+   "label": "Total Declared",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lvhg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_vtur",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "monthly_break_down",
+   "fieldtype": "Table",
+   "label": "Monthly Break Down",
+   "options": "Monthly Break Down"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "EID-.YYYY.-.####"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-06 14:33:33.055727",
+ "modified_by": "Administrator",
+ "module": "HR Management",
+ "name": "Employee Investment Declaration",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
